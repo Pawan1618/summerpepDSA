@@ -113,6 +113,7 @@
 | [3005-count-elements-with-maximum-frequency](https://github.com/Pawan1618/summerpepDSA/tree/master/3005-count-elements-with-maximum-frequency) |
 | [3069-distribute-elements-into-two-arrays-i](https://github.com/Pawan1618/summerpepDSA/tree/master/3069-distribute-elements-into-two-arrays-i) |
 | [3105-longest-strictly-increasing-or-strictly-decreasing-subarray](https://github.com/Pawan1618/summerpepDSA/tree/master/3105-longest-strictly-increasing-or-strictly-decreasing-subarray) |
+| [3361-shift-distance-between-two-strings](https://github.com/Pawan1618/summerpepDSA/tree/master/3361-shift-distance-between-two-strings) |
 | [3693-climbing-stairs-ii](https://github.com/Pawan1618/summerpepDSA/tree/master/3693-climbing-stairs-ii) |
 | [3718-smallest-missing-multiple-of-k](https://github.com/Pawan1618/summerpepDSA/tree/master/3718-smallest-missing-multiple-of-k) |
 | [3727-maximum-alternating-sum-of-squares](https://github.com/Pawan1618/summerpepDSA/tree/master/3727-maximum-alternating-sum-of-squares) |
@@ -156,6 +157,7 @@
 | [2124-check-if-all-as-appears-before-all-bs](https://github.com/Pawan1618/summerpepDSA/tree/master/2124-check-if-all-as-appears-before-all-bs) |
 | [2243-calculate-digit-sum-of-a-string](https://github.com/Pawan1618/summerpepDSA/tree/master/2243-calculate-digit-sum-of-a-string) |
 | [3014-minimum-number-of-pushes-to-type-word-i](https://github.com/Pawan1618/summerpepDSA/tree/master/3014-minimum-number-of-pushes-to-type-word-i) |
+| [3361-shift-distance-between-two-strings](https://github.com/Pawan1618/summerpepDSA/tree/master/3361-shift-distance-between-two-strings) |
 | [3498-reverse-degree-of-a-string](https://github.com/Pawan1618/summerpepDSA/tree/master/3498-reverse-degree-of-a-string) |
 ## Backtracking
 |  |
@@ -367,6 +369,7 @@
 ## Prefix Sum
 |  |
 | ------- |
+| [3361-shift-distance-between-two-strings](https://github.com/Pawan1618/summerpepDSA/tree/master/3361-shift-distance-between-two-strings) |
 | [3903-smallest-stable-index-i](https://github.com/Pawan1618/summerpepDSA/tree/master/3903-smallest-stable-index-i) |
 | [3904-smallest-stable-index-ii](https://github.com/Pawan1618/summerpepDSA/tree/master/3904-smallest-stable-index-ii) |
 ## Geometry
